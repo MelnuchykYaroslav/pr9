@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сонячна система — Планети та факти</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <h1>🌌 Сонячна система</h1>
+
+            <button class="burger-btn" id="burgerBtn" aria-label="Відкрити меню" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#intro">Про систему</a>
+                <a href="#planets">Планети</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="intro" class="intro">
+            <h2>Наша космічна домівка</h2>
+            <p>Сонячна система сформувалася близько 4,6 мільярда років тому. У її центрі знаходиться зірка Сонце, навколо якої обертаються вісім великих планет, поділених на земну групу та газових і крижаних гігантів.</p>
+        </section>
+
+        <section id="planets">
+            <h2 class="section-title">Планети Сонячної системи</h2>
+            
+            <div class="planets-grid">
+                
+                <article class="card">
+                    <img src="planets/mercury.jpg" alt="Меркурій" width="300" height="220">
+                    <div class="card-body">
+                        <h3>1. Меркурій</h3>
+                        <p class="tag">Земна група</p>
+                        <p>Найменша та найближча до Сонця планета. Рік тут триває всього 88 земних діб, а перепади температур сягають від -180°C вночі до +430°C вдень.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/venerus.jpg" alt="Венера" width="300" height="220">
+                    <div class="card-body">
+                        <h3>2. Венера</h3>
+                        <p class="tag">Земна група</p>
+                        <p>Найгарячіша планета Сонячної системи (+465°C) через щільну атмосферу з вуглекислого газу. Вона обертається навколо своєї осі у зворотному напрямку.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/Earth.jpg" alt="Земля" width="300" height="220">
+                    <div class="card-body">
+                        <h3>3. Земля</h3>
+                        <p class="tag">Земна група</p>
+                        <p>Єдина відома планета, на якій існує життя та рідка вода на поверхні (займає близько 71% площі). Має один природний супутник — Місяць.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/mars.jpg" alt="Марс" width="300" height="220">
+                    <div class="card-body">
+                        <h3>4. Марс</h3>
+                        <p class="tag">Земна група</p>
+                        <p>«Червона планета», колір якої зумовлений оксидом заліза (іржею) у ґрунті. Тут розташована найвища гора Сонячної системи — вулкан Олімп (21 км).</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/Jupiter.jpg" alt="Юпітер" width="300" height="220">
+                    <div class="card-body">
+                        <h3>5. Юпітер</h3>
+                        <p class="tag">Газовий гігант</p>
+                        <p>Найбільша планета системи, маса якої у 2,5 раза перевищує масу всіх інших планет разом узятих. Відомий своєю Великою червоною плямою — гігантським штормом.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/Saturn.jpg" alt="Сатурн" width="300" height="220">
+                    <div class="card-body">
+                        <h3>6. Сатурн</h3>
+                        <p class="tag">Газовий гігант</p>
+                        <p>Планета з найпомітнішою системою кілець, що складаються з мільярдів частинок льоду та каміння. Сатурн настільки легкий, що міг би плавати у воді.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/Uranus.jpg" alt="Уран" width="300" height="220">
+                    <div class="card-body">
+                        <h3>7. Уран</h3>
+                        <p class="tag">Крижаний гігант</p>
+                        <p>Найхолодніша планета (-224°C), атмосфера якої містить метан, що надає їй блакитного кольору. Уран обертається ніби «лежачи на боці» (нахил осі 98°).</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="planets/neptun.jpg" alt="Нептун" width="300" height="220">
+                    <div class="card-body">
+                        <h3>8. Нептун</h3>
+                        <p class="tag">Крижаний гігант</p>
+                        <p>Найвіддаленіша від Сонця планета, де дмуть найсильніші вітри в Сонячній системі — їхня швидкість досягає 2100 км/год. Один оберт навколо Сонця триває 165 років.</p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
